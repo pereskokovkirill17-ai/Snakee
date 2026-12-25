@@ -167,7 +167,7 @@ function reset() {
   direction = {x: 1, y: 0};
   nextDirection = {x: 1, y: 0};
 
-  score = 10;
+  score = 0;
   running = false;
   over = false;
 
@@ -285,7 +285,7 @@ function tick() {
   snake.unshift(head);
 
   if (eating) {
-    score += 10;
+    score += 1;
     scoreEl.textContent = score;
 
     placeFood();
